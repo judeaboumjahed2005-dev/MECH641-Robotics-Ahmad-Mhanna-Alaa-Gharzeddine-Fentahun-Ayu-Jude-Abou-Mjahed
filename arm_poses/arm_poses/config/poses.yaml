@@ -1,0 +1,4 @@
+# Joint angles J1..J6 in degrees (Dobot CR10), saved from /joint_states.
+# initial: arm above the table (camera scan pose). tray_above: above the tray.
+initial: [-61.207, 7.293, -111.111, 14.766, 89.998, 204.241]
+tray_above: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]   # REPLACE before use (see README)
